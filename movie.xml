@@ -3,7 +3,7 @@
 
     <movie>
         <title>Inception</title>
-        <profit>829M</profit>
+        <profit>829</profit>
         <genre>Sci-Fi</genre>
         <releaseDate>2010</releaseDate>
         <platform>Netflix</platform>
@@ -11,7 +11,7 @@
 
     <movie>
         <title>Avatar</title>
-        <profit>2.8B</profit>
+        <profit>2800</profit>
         <genre>Action</genre>
         <releaseDate>2009</releaseDate>
         <platform>Disney+</platform>
@@ -19,7 +19,7 @@
 
     <movie>
         <title>Interstellar</title>
-        <profit>677M</profit>
+        <profit>677</profit>
         <genre>Sci-Fi</genre>
         <releaseDate>2014</releaseDate>
         <platform>HBO Max</platform>
@@ -27,7 +27,7 @@
 
     <movie>
         <title>Dune</title>
-        <profit>402M</profit>
+        <profit>402</profit>
         <genre>Adventure</genre>
         <releaseDate>2021</releaseDate>
         <platform>MAX</platform>
